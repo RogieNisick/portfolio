@@ -239,6 +239,9 @@ dialog::backdrop { background: #070b09c9; }
 }
 
 .catalog-summary { color: var(--muted); margin-top: .75rem; }
+.catalog-more { display: flex; justify-content: center; margin-top: 1.75rem; }
+.catalog-more .button { cursor: pointer; color: var(--text); }
+.catalog-more .button:hover { color: var(--accent); }
 .model-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -269,8 +272,7 @@ dialog::backdrop { background: #070b09c9; }
 .model-caption h3 { font-size: clamp(.98rem, 1.4vw, 1.17rem); line-height: 1.22; letter-spacing: -.025em; overflow-wrap: anywhere; }
 .model-link:hover h3 { color: var(--accent); }
 .model-views { color: var(--muted); font-size: .82rem; }
-.print-section { border-bottom: 1px solid var(--line); }
-.print-grid .project { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: stretch; }
+.print-section { border-bottom: 1px solid var(--line); }.print-grid .project { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: stretch; }
 .print-grid .project.has-no-media { grid-template-columns: minmax(0, 1fr); }
 .print-grid .project-copy { padding: clamp(1.25rem, 3.8vw, 3rem); justify-content: center; }
 .print-grid .project h3 { font-size: clamp(1.75rem, 3.4vw, 3.25rem); }

@@ -137,7 +137,7 @@ const viewFormat = new Intl.NumberFormat("ru-RU");
 const viewPlural = new Intl.PluralRules("ru-RU");
 const viewLabels = {one: "просмотр", few: "просмотра", many: "просмотров", other: "просмотра"};
 const modelGrid = document.getElementById("work-grid");
-for (const model of sketchfabModels) {
+const modelItems = sketchfabModels.map((model) => {
   const item = element("li", "model-item");
   const link = element("a", "model-link");
   link.href = model.url;
@@ -157,7 +157,21 @@ for (const model of sketchfabModels) {
   );
   link.append(media, caption);
   item.append(link);
-  modelGrid.append(item);
+  return item;
+});
+
+const MODEL_PREVIEW = 8;
+const modelToggle = document.getElementById("work-toggle");
+modelGrid.replaceChildren(...modelItems.slice(0, MODEL_PREVIEW));
+if (modelToggle) {
+  if (modelItems.length <= MODEL_PREVIEW) modelToggle.hidden = true;
+  modelToggle.addEventListener("click", () => {
+    const expanded = modelToggle.getAttribute("aria-expanded") === "true";
+    modelGrid.replaceChildren(...(expanded ? modelItems.slice(0, MODEL_PREVIEW) : modelItems));
+    modelToggle.setAttribute("aria-expanded", String(!expanded));
+    modelToggle.textContent = expanded ? "Смотреть все модели" : "Свернуть каталог";
+    if (expanded) modelGrid.scrollIntoView({block: "start"});
+  });
 }
 
 for (const key of Object.keys(grids)) renderGrid(key, portfolio[key]);
