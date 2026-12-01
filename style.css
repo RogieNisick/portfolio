@@ -429,3 +429,18 @@ dialog::backdrop { background: #070b09c9; }
   .ach-card.wide .ach-media { aspect-ratio: 4 / 3; }
   .ach-copy { padding: .9rem .9rem 1rem; }
 }
+
+@media (min-width: 1921px) {
+  .hero-picture { inset: 0 0 0 auto; width: min(1600px, 66vw); }
+  .hero-picture img { object-position: 45% 38%; }
+  .hero::after {
+    background:
+      linear-gradient(90deg,
+        #101713 0,
+        #101713 calc(100% - min(1600px, 66vw)),
+        #111815d9 calc(100% - min(1600px, 66vw) + 120px),
+        #1118158c calc(100% - min(1600px, 66vw) + 320px),
+        transparent calc(100% - min(1600px, 66vw) + 560px)),
+      linear-gradient(0deg, #0d1514df, transparent 34%);
+  }
+}
