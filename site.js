@@ -8,7 +8,7 @@ const grids = {
 };
 const dialog = document.getElementById("case");
 const dialogBody = document.getElementById("case-body");
-const projects = new Map([...Object.values(portfolio).flat(), roomProject].map((project) => [project.id, project]));
+const projects = new Map([...Object.values(portfolio).flat(), roomProject, ...achievements].map((project) => [project.id, project]));
 
 function element(tag, className, content) {
   const node = document.createElement(tag);
