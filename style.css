@@ -403,27 +403,6 @@ dialog::backdrop { background: #070b09c9; }
 }
 .ach-year { left: .55rem; bottom: .55rem; color: #eef4e9; background: #0c110fd9; }
 .ach-award { left: .55rem; top: .55rem; color: var(--dark); background: var(--accent); }
-.ach-cover {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: .28rem;
-  background: radial-gradient(ellipse at 50% 115%, #414c3e, #1a231c 72%);
-}
-.ach-rank {
-  display: grid;
-  place-items: center;
-  width: clamp(3.6rem, 7vw, 5rem);
-  aspect-ratio: 1;
-  border: 1px solid #93a18f;
-  border-radius: 50%;
-  color: #e7ece1;
-  font-size: clamp(1.6rem, 3vw, 2.25rem);
-  font-weight: 800;
-  letter-spacing: -.04em;
-}
-.ach-rank-label { color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; }
 .ach-copy { display: flex; flex-direction: column; flex: 1; gap: .28rem; padding: 1rem 1.05rem 1.1rem; }
 .ach-kicker { color: #b6d7a4; font-size: .8rem; font-weight: 800; line-height: 1.35; }
 .ach-copy h3 { margin: .05rem 0; font-size: clamp(1.18rem, 1.55vw, 1.42rem); letter-spacing: -.035em; }
