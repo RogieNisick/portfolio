@@ -51,6 +51,9 @@ const portfolio = {
       id: "equity-commons", type: "Unity · Образовательный VR",
       title: "Equity Commons",
       summary: "Иммерсивные учебные сценарии для специалистов здравоохранения.",
+      contain: true,
+      images: [["equity-commons", "Сцена в Unity: доктор Дуррани и реплики диалога в больничной палате"]],
+      detail: "Кадр из обучающего VR-сценария в Unity: больничная палата, персонаж-врач и реплики диалога. Проект — иммерсивные сценарии для подготовки медицинских специалистов.",
       links: [["О проекте Equity Commons", "https://equity-commons.com/product"]]
     },
     {
